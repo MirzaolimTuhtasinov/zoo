@@ -9,4 +9,8 @@ export class DogService {
   introduce(): string {
     return 'i am REX!';
   }
+
+  modifyDetail(): string {
+    return "Successfully modified";
+  }
 }
